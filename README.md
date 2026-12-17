@@ -94,6 +94,10 @@ Sin mención, el mensaje del grupo se envía normal (no se falsea).
 
 El código vive en el repo `FakeChatModule` del entorno de desarrollo, no en este repo. La APK publicada está firmada y verificada.
 
+## Licencia
+
+Uso gratuito y no comercial. No es open source: no se puede vender, empaquetar ni monetizar esta herramienta sin autorizacion. La licencia cubre solo este modulo, no WhatsApp. Detalles en [LICENSE](LICENSE). Uso comercial: Telegram [@ghidraxxx](https://t.me/ghidraxxx).
+
 ## Aviso
 
 Es un módulo de modificación local. Úsalo en tu propio dispositivo y con tu propia cuenta. Actualizar WhatsApp puede romper los hooks; si eso pasa, hay que recompilar contra la nueva versión.
